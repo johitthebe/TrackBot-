@@ -1,7 +1,7 @@
 # **TrackBot (order-status-agent)**
+A Python-based Al assistant that uses Google's Gemini API to identify and execute Python functions through LLM tool calling.
 
 ## **Features**
-
 ### **Week 1: Order Query Agent**
 - Integrated Google Gemini API with function calling using Python
 - Built terminal-based order lookup agent with two tools
