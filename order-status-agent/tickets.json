@@ -1,0 +1,107 @@
+[
+  {
+    "id": "T001",
+    "subject": "Where is my order?",
+    "body": "I ordered a wireless mouse last week and it hasn't arrived yet. Can you check the status? My order ID is A123.",
+    "customer_email": "maya@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": "T002",
+    "subject": "Request refund for cancelled order",
+    "body": "I cancelled my laptop stand order B200 and want to know when I'll get my money back.",
+    "customer_email": "sam@example.com",
+    "order_id": "B200"
+  },
+  {
+    "id": "T003",
+    "subject": "Item not working",
+    "body": "The mechanical keyboard I received (order A124) has several keys that don't work. This seems like a defect.",
+    "customer_email": "john@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": "T004",
+    "subject": "Delivery delayed",
+    "body": "My monitor order C300 was supposed to arrive yesterday but it's still not here. What's going on?",
+    "customer_email": "sam@example.com",
+    "order_id": "C300"
+  },
+  {
+    "id": "T005",
+    "subject": "Want to return delivered item",
+    "body": "I received the USB-C hub (order A125) but it doesn't have enough ports. Can I return it for a refund?",
+    "customer_email": "lisa@example.com",
+    "order_id": "A125"
+  },
+  {
+    "id": "T006",
+    "subject": "Charged twice",
+    "body": "I was charged twice for order B201. Please refund the duplicate charge immediately.",
+    "customer_email": "maya@example.com",
+    "order_id": "B201"
+  },
+  {
+    "id": "T007",
+    "subject": "Track my shipment",
+    "body": "Can you tell me where my webcam order B201 is right now? I need it for a meeting tomorrow.",
+    "customer_email": "maya@example.com",
+    "order_id": "B201"
+  },
+  {
+    "id": "T008",
+    "subject": "Wrong item received",
+    "body": "I ordered a wireless mouse but received a wired one instead. Order A123. Need to return this.",
+    "customer_email": "maya@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": "T009",
+    "subject": "Account login issue",
+    "body": "I can't log into my account. Keep getting an error message saying 'Invalid credentials' even though my password is correct.",
+    "customer_email": "alex@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T010",
+    "subject": "Question about order status",
+    "body": "What does 'processing' mean? How long until my keyboard A124 ships?",
+    "customer_email": "john@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": "T011",
+    "subject": "Cancel my order",
+    "body": "I need to cancel order C300. I ordered the wrong size monitor.",
+    "customer_email": "sam@example.com",
+    "order_id": "C300"
+  },
+  {
+    "id": "T012",
+    "subject": "Missing items in package",
+    "body": "My order B201 arrived but the USB cable is missing from the package. Is this included?",
+    "customer_email": "maya@example.com",
+    "order_id": "B201"
+  },
+  {
+    "id": "T013",
+    "subject": "Refund not received",
+    "body": "I returned order B200 two weeks ago but haven't received my refund yet. What's the status?",
+    "customer_email": "sam@example.com",
+    "order_id": "B200"
+  },
+  {
+    "id": "T014",
+    "subject": "Product recommendation",
+    "body": "I'm looking for a good wireless keyboard under $100. What do you recommend?",
+    "customer_email": "newcustomer@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T015",
+    "subject": "Damaged package",
+    "body": "Order A125 arrived but the box was completely crushed. The item inside seems okay but I'm worried. Should I return it?",
+    "customer_email": "lisa@example.com",
+    "order_id": "A125"
+  }
+]

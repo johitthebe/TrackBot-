@@ -1,5 +1,3 @@
-"""Order status lookup using Gemini function calling."""
-
 import json
 import os
 import sys
@@ -9,7 +7,7 @@ from google import genai
 
 from tools import TOOL_FUNCTIONS, TOOL_SCHEMAS
 
-DEFAULT_MODEL = "gemini-2.0-flash-exp"
+DEFAULT_MODEL = "gemini-3.5-flash"
 DEFAULT_QUESTION = "What's the status of order A123?"
 MAX_ROUNDS = 5
 
